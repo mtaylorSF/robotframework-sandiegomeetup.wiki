@@ -1,3 +1,3 @@
 * [[Home|Home]]
-* Meetups
+* Meetups Notes
   * [[Meetup 001|Meetup 001]]
