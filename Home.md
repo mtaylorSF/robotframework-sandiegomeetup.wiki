@@ -1,4 +1,4 @@
-Welcome to the **robotframework san diego meetup** wiki!
+Welcome to the San Diego Robot Meetup Wiki
 
 
 **Additional Stuff & Things**
