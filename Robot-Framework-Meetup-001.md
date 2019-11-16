@@ -1,5 +1,3 @@
-# Robot Framework Meetup 001
-
 ## Getting started with Robot Framework
 
 #### Prerequisites
