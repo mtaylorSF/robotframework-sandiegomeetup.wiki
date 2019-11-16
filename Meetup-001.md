@@ -9,9 +9,13 @@
 
 ## Test Cases Structures
 ### 01_launchBrowser.robot
+* **[Basic]** Use the SeleniumLibrary to run a single Test Cases
 ### 02_launchBrowser.robot
+* **[Basic]** Convert the single test case to a Keyword and reuse it to drive additional test cases
 ### 03_launchBrowser.robot
+* **[Intermediate]** Convert Keyword to Suite Setup and reduce the test cases down to there core assertions
 ### 04_launchBrowser.robot
+* **[Intermediate]** Move Keyword to a resource file and convert xpath elements to variables  
 
 ## Different Browser / Same Tests
 ### Command line Argument Change 
