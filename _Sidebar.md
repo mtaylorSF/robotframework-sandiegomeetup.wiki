@@ -1,3 +1,3 @@
 * [[Home|Home]]
 * Meetups
-  * [[Meetup001]|[Meetup001]]
+  * [[Meetup 001 - 11/19/2019|Meetup 001]]
