@@ -1,3 +1,3 @@
-* [[Home|San Diego Robot Meetup Wiki]]
+* [[Home|Home]]
 * Meetups Notes
   * [[Meetup 001|Meetup 001]]
