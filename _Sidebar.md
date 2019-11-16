@@ -1,3 +1,3 @@
-* [Home][Home]
+* [[Home|Home]]
 * Meetups
-  * [Meetup001][Meetup001]
+  * [[Meetup001]|[Meetup001]]
