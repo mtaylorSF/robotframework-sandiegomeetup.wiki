@@ -2,7 +2,7 @@
 ## Getting started with Robot Framework
 
 #### Prerequisites
-1. Python Installed (either locally or with virtualenv[or similar]) [Addition Install instructions](https://github.com/robotframework/robotframework/blob/master/INSTALL.rst)
+1. [Python Installed](https://github.com/robotframework/robotframework/blob/master/INSTALL.rst)-_(virtualenv works too!!!)_
 2. [PIP Installed](https://ahmadawais.com/install-pip-macos-os-x-python/)
 3. Robot Framework Installed `pip install robotframework` or ``pip install -r requirements.txt``
 
@@ -12,5 +12,6 @@
 ### 03_launchBrowser.robot
 ### 04_launchBrowser.robot
 
-## Different Browser / Same Tests : Command line Argument Change 
+## Different Browser / Same Tests
+### Command line Argument Change 
 `robot -v BROWSER:FIREFOX -d test_output tests/04_launchBrowser.robot`
