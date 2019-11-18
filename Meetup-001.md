@@ -7,6 +7,8 @@
 3. Browser Drivers - chromedriver & geckodriver - download and mv to `/usr/local/bin`
 4. Robot Framework Installed `pip install robotframework` or `pip install -r requirements.txt`
 
+PC Setup - https://www.swtestacademy.com/getting-started-robotframework/
+
 ## Test Cases Structures
 [Source found here](https://github.com/mtaylorSF/robotframework-sandiegomeetup/tags)
 ### 01_launchBrowser.robot
