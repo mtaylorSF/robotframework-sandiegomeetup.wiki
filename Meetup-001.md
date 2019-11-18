@@ -8,6 +8,7 @@
 4. Robot Framework Installed `pip install robotframework` or `pip install -r requirements.txt`
 
 ## Test Cases Structures
+(Source found here](https://github.com/mtaylorSF/robotframework-sandiegomeetup/tags)
 ### 01_launchBrowser.robot
 * **[Basic]** Use the SeleniumLibrary to run a single Test Cases
 ### 02_launchBrowser.robot
